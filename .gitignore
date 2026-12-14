@@ -12,3 +12,4 @@
 /scripts/*
 !/scripts/repair_ngui_shaders.py
 !/scripts/build_macos_unity62.sh
+!/scripts/install_macos.sh
